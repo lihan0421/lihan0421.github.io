@@ -9,6 +9,17 @@ redirect_from:
 
 Hi, I am a third-year Master’s student in the LLM for Software Engineering Lab (LLMSE) at Shanghai Jiao Tong University (SJTU), advised by [Prof. Xiaodong Gu](https://guxd.github.io/) and [Prof. Beijun Shen](https://base.sjtu.edu.cn/home/doku.php?id=mem:bjshen). My research focuses on LLM-powered coding agents for repository-level software engineering, particularly automated issue resolution and agents that acquire and reuse project-specific skills.
 
+## 📢 News
+
+- **2026.12** — [SkillForge](https://arxiv.org/abs/2608.18933) was accepted to **ICSE 2027** (co-first author).
+- **2026.12** — Named an **Outstanding Graduate of SJTU** (Master’s, Class of 2027).
+- **2026.11** — Received the **BODE Scholarship (博德奖学金)**.
+- **2026.10** — Received the SJTU “Triple-A” Student Award.
+- **2026** — Received the **First-Class Graduate Academic Scholarship**.
+- **2025.12** — [SWE-Debate](https://arxiv.org/abs/2507.23348) was accepted to **ICSE 2026** (co-first author).
+
+---
+
 ## 🧐 Research Interests
 - **AI for Software Engineering:** repository-level code generation, automated debugging and software issue resolution, SWE-bench
 - **LLM Agents:** multi-agent collaboration, skill learning and reuse, experience-driven agents, retrieval-augmented generation
@@ -16,6 +27,8 @@ Hi, I am a third-year Master’s student in the LLM for Software Engineering Lab
 ---
 
 ## 📝 Publications
+
+*† Equal contribution (co-first authors).*
 
 <div class="pub-entry">
 <p class="pub-title">SWE-Debate: Competitive Multi-Agent Debate for Software Issue Resolution</p>
@@ -25,7 +38,7 @@ Hi, I am a third-year Master’s student in the LLM for Software Engineering Lab
 
 <div class="pub-entry">
 <p class="pub-title">SkillForge: Self-Distilling Agents for Project-Specific Issue Resolution</p>
-<p class="pub-authors">Silin Chen, Han Li, Xiaodong Gu, Yuling Shi, Haibing Guan</p>
+<p class="pub-authors">Silin Chen†, Han Li†, Xiaodong Gu, Yuling Shi, Haibing Guan</p>
 <p class="pub-meta"><a class="pill conf" href="https://arxiv.org/abs/2608.18933">ICSE 2027 (Accepted)</a></p>
 </div>
 
