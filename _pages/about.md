@@ -7,11 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I am a third-year Master’s student in the LLM for Software Engineering Lab (LLMSE), affiliated with the School of Software at Shanghai Jiao Tong University in China. I’m grateful to be advised by [Prof. Xiaodong Gu](https://guxd.github.io/) and [Prof. Beijun Shen](https://base.sjtu.edu.cn/home/doku.php?id=mem:bjshen).
+Hi, I am a third-year Master’s student in the LLM for Software Engineering Lab (LLMSE) at Shanghai Jiao Tong University (SJTU), advised by [Prof. Xiaodong Gu](https://guxd.github.io/) and [Prof. Beijun Shen](https://base.sjtu.edu.cn/home/doku.php?id=mem:bjshen). My research focuses on LLM-powered coding agents for repository-level software engineering, particularly automated issue resolution and agents that acquire and reuse project-specific skills.
 
 ## 🧐 Research Interests
-- **Software Engineering:** code generation, code debugging, software issue resolution, SWE-bench
-- **Natural Language Processing:** retrieval augmented generation, multi-agent systems
+- **AI for Software Engineering:** repository-level code generation, automated debugging and software issue resolution, SWE-bench
+- **LLM Agents:** multi-agent collaboration, skill learning and reuse, experience-driven agents, retrieval-augmented generation
 
 ---
 
@@ -26,7 +26,7 @@ Hi, I am a third-year Master’s student in the LLM for Software Engineering Lab
 <div class="pub-entry">
 <p class="pub-title">SkillForge: Self-Distilling Agents for Project-Specific Issue Resolution</p>
 <p class="pub-authors">Silin Chen, Han Li, Xiaodong Gu, Yuling Shi, Haibing Guan</p>
-<p class="pub-meta"><a class="pill" href="https://arxiv.org/abs/2608.18933">arXiv</a><span class="pill review">Under Review</span></p>
+<p class="pub-meta"><a class="pill conf" href="https://arxiv.org/abs/2608.18933">ICSE 2027 (Accepted)</a></p>
 </div>
 
 <div class="pub-entry">
@@ -88,11 +88,11 @@ Hi, I am a third-year Master’s student in the LLM for Software Engineering Lab
 
 ## 🏆 Awards & Honors
 ### 🎓 Personal Honors
-- **Outstanding Graduate of Shanghai Jiao Tong University** (2024.05)
+- **Outstanding Graduate of Shanghai Jiao Tong University** (Class of 2027, Master’s)
+- **Outstanding Graduate of Shanghai Jiao Tong University** (2024.05, Bachelor’s)
 - **Excellent Graduate of the SJTU Youth Marxism School** (2023.04)
 
 ### 🏅 University Honors
-- SJTU “Triple-A” Student Award (2027.10)
 - SJTU “Triple-A” Student Award (2026.10)
 - SJTU “Triple-A” Student Award (2025.10)
 - Excellent Communist Youth League Member of SJTU (2023.09)
@@ -101,7 +101,9 @@ Hi, I am a third-year Master’s student in the LLM for Software Engineering Lab
 - SJTU “Triple-A” Student Award (2021.09)
 
 ### 💰 Scholarships
-- Graduate Student Excellence Scholarship (2025.11)
+- **BODE Scholarship (博德奖学金)** (2026.11)
+- **First-Class Graduate Academic Scholarship** (2026)
+- First-Class Graduate Student Excellence Scholarship (2025.11)
 - COSCO Shipping Scholarship (2023.12)
 - Longhu Foundation Scholarship (2022.09)
 - Tencent Scholarship (2021.09)
